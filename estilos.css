@@ -1,0 +1,76 @@
+body {
+        color: hsla(202, 58%, 15%, 0.517);
+        background-color: rgb(220, 220, 220);
+        text-align: center;
+}
+h1 {
+    font-family: 'Arial Black', sans-serif;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+    background-color: rgb(109, 155, 255);
+}
+h2 {
+    font-family: 'Verdana', sans-serif;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    text-decoration: overline;
+    text-transform: capitalize;
+    background-color: rgb(170, 200, 252);
+}
+h3 {
+    font-family: 'Courier New', monospace;
+    color: rgb(0, 0, 255);
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+a {
+    font-family: 'Times New Roman', serif;
+    color: rgb(255, 255, 255);
+    background-color: rgb(255, 0, 0);
+    text-align: right;
+    text-decoration: underline;
+}
+p {
+    font-family: 'Georgia', serif;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    text-indent: 50px;
+    line-height: 1.5;
+    background-color: rgb(195, 212, 212);
+}
+strong {
+    color: rgb(255, 140, 0);
+}
+em {
+    color: rgb(0, 255, 179);
+    background-color: black;
+}
+
+#enunciado {
+    font-family: 'Courier New', monospace;
+    color: rgb(9, 24, 233);
+    text-align: none;
+    text-decoration: underline;
+    text-transform: uppercase;
+    background-color: rgb(227, 255, 219);
+}
+#negro {
+    color: rgb(0, 0, 0);
+    background-color:rgba(109, 155, 255, 0)
+}
+p em {
+    background-color: rgb(3, 33, 40);
+}
+
+#rojo {
+    color: rgb(255, 0, 0);
+    background-color:rgb(232, 164, 164)
+}
+#twitter {
+    color: rgb(255, 255, 255);
+    background-color:rgb(56, 100, 231)
+   
+}
